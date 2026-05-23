@@ -43,6 +43,12 @@
   }
 }
 
+.cardLink {
+  text-decoration: none;
+  display: block;
+  cursor: pointer;
+}
+
 .card {
   position: relative;
   padding: 20px;
@@ -62,6 +68,30 @@
 .card:hover .corner { border-color: rgba(255, 255, 255, 0.5); }
 
 @media (min-width: 640px) { .card { padding: 32px; } }
+
+.imageContainer {
+  position: relative;
+  width: 100%;
+  height: 200px;
+  margin-bottom: 16px;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid rgba(34, 197, 94, 0.2);
+}
+
+@media (min-width: 640px) {
+  .imageContainer {
+    height: 250px;
+    margin-bottom: 20px;
+  }
+}
+
+.projectImage {
+  object-fit: cover;
+  object-position: center;
+  width: 100%;
+  height: 100%;
+}
 
 .corner {
   position: absolute;

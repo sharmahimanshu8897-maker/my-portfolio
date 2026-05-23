@@ -24,8 +24,8 @@ export default function Navbar() {
             </Link>
           ))}
           <a
-            href="/documents/Himanshu_resume.pdf"
-            download
+            href="/HimanshuResume.pdf"
+            download="HimanshuResume.pdf"
             className={`btn-bounce ${styles.cvBtn}`}
           >
             Download CV
@@ -58,8 +58,8 @@ export default function Navbar() {
             </Link>
           ))}
           <a
-            href="/documents/Himanshu_resume.pdf"
-            download
+            href="/HimanshuResume.pdf"
+            download="HimanshuResume.pdf"
             className={styles.mobileCvBtn}
             onClick={() => setOpen(false)}
           >
