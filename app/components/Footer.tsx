@@ -30,7 +30,7 @@ export default function Footer() {
       </div>
 
       <p className={styles.tagline} style={{ opacity: visible ? 1 : 0 }}>
-        Building modern and responsive web experiences.
+        Building modern and responsive website experiences.
       </p>
 
       <div className={styles.socialLinks} style={{ opacity: visible ? 1 : 0 }}>
